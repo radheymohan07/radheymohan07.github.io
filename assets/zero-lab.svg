@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Zero Lab placeholder key art">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14181F"/><stop offset="1" stop-color="#0B0D10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#57D7E3" stop-opacity="0.16"/><stop offset="1" stop-color="#57D7E3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g stroke="#242C37" stroke-width="1" opacity="0.55">
+    <path d="M0 180H1280M0 360H1280M0 540H1280M320 0V720M640 0V720M960 0V720"/>
+  </g>
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#242C37" stroke-width="2"/>
+  <text x="640" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#F2F5F8" letter-spacing="8">ZERO LAB</text>
+  <text x="640" y="384" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#57D7E3" letter-spacing="4">FIRST-PERSON SCI-FI SUBTERRANEAN HORROR · UE5</text>
+  <text x="640" y="640" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#9AA6B2">16:9 key art placeholder — replace assets/zero-lab.svg with a 1280×720 capture (see README)</text>
+</svg>
