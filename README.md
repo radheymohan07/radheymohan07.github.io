@@ -32,14 +32,16 @@ assets/Radhey_Mohan_Resume.pdf Placeholder resume — replace with your real PDF
 Replace `assets/Radhey_Mohan_Resume.pdf` with your real resume **using the exact same filename**.
 Both "Resume" buttons (nav + footer) already point to it — no HTML edits needed.
 
-## How to update contact links
+## Contact links
 
-In `index.html`, search for `TODO` and replace:
-- `mailto:your.email@example.com` → your real email
-- `https://www.linkedin.com/in/your-linkedin` → your LinkedIn profile URL
-- `https://www.youtube.com/@your-channel` → your YouTube channel URL
+All contact links are live (no placeholders):
+- Email: `radheymohan.ue5@gmail.com`
+- LinkedIn: https://www.linkedin.com/in/radhey-mohan-87688b357
+- ArtStation: https://radheymohan.artstation.com
+- GitHub: https://github.com/radheymohan07
 
-ArtStation is already wired to https://radheymohan.artstation.com.
+To change them later, edit the `contact-links` list in the footer of `index.html`.
+The Zero Lab modal also has a "View Full Breakdown on ArtStation" button linking to the ArtStation profile.
 
 ## How to enable Project 3 (Coming Soon card)
 
